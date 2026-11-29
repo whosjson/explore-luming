@@ -1,0 +1,326 @@
+{
+  "version": "2026-10-27",
+  "retrieval_cutoff": "2026-10-27",
+  "source_count": 35,
+  "sources": [
+    {
+      "id": "S01",
+      "title": "国家统计局：2025年国民经济和社会发展统计公报",
+      "published": "2026-02-28",
+      "observation_period": "2025年末",
+      "evidence_type": "官方统计",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S02",
+      "title": "2025年度国家老龄事业发展公报（政府网站转载）",
+      "published": "2026-07-31；转载08-03",
+      "observation_period": "2025年",
+      "evidence_type": "官方公报",
+      "url": "https://www.hunan.gov.cn/zqt/zcsd/202608/t20260803_34038369.html",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S03",
+      "title": "国家医保局：长期护理保险制度建设进展",
+      "published": "2026-09-04",
+      "observation_period": "截至该次发布",
+      "evidence_type": "官方行政数据",
+      "url": "https://www.nhsa.gov.cn/art/2026/9/4/art_14_22007.html",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S04",
+      "title": "关于加快建立长期护理保险制度的意见",
+      "published": "2026-03-26",
+      "observation_period": "制度目标及实施原则",
+      "evidence_type": "中央政策",
+      "url": "https://legalinfo.moj.gov.cn/pub/sfbzhfx/zhfxfzzx/fzzxyw/202603/t20260326_533140.html",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S05",
+      "title": "关于进一步完善价格形成机制 推动普惠养老服务提质扩面的指导意见",
+      "published": "2026-10-16（文件日期10-12）",
+      "observation_period": "发改价格〔2026〕1476号",
+      "evidence_type": "国家政策",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202610/t20261016_1408179_ext.html",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S06",
+      "title": "国家发展改革委：普惠养老价格政策解读",
+      "published": "2026-10-16",
+      "observation_period": "价格分类与动态调整机制",
+      "evidence_type": "官方解读",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202610/t20261016_1408189.html",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S07",
+      "title": "养老服务消费补贴惠及超246万名失能老人",
+      "published": "2026-10-08",
+      "observation_period": "截至2026-10-07",
+      "evidence_type": "政府网站转载人民日报",
+      "url": "https://legalinfo.moj.gov.cn/pub/sfbzhfx/zhfxfzzx/fzzxrdtj/202610/t20261008_540428.html",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S08",
+      "title": "鱼跃医疗2026年第三季度报告",
+      "published": "2026-10-24",
+      "observation_period": "2026年1—9月／第三季度",
+      "evidence_type": "上市公司财报，未经审计",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225618620.PDF",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S09",
+      "title": "可孚医疗2026年半年度报告",
+      "published": "2026-08-29",
+      "observation_period": "2026年1—6月",
+      "evidence_type": "上市公司财报，未经审计",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225525768.PDF",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S10",
+      "title": "HERE FY2026第四季度及全年业绩",
+      "published": "2026-09-22",
+      "observation_period": "截至2026-06-30财年",
+      "evidence_type": "公司业绩公告，未经审计",
+      "url": "https://ir.heregroup.com/news-releases/news-release-details/here-announces-unaudited-financial-results-fourth-quarter-and",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S11",
+      "title": "水滴2026年第二季度业绩",
+      "published": "2026-09-08",
+      "observation_period": "2026年第二季度／上半年",
+      "evidence_type": "公司业绩公告，未经审计",
+      "url": "https://ir.waterdrop-inc.com/download/WDH_2026Q2_ER.pdf",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S12",
+      "title": "南京新百2026年半年度报告",
+      "published": "2026-08-26",
+      "observation_period": "2026年1—6月",
+      "evidence_type": "公司公告，交易资讯平台转载",
+      "url": "https://data.eastmoney.com/notices/detail/600682/AN202608261828498088.html",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S13",
+      "title": "CNNIC第57次中国互联网络发展状况统计报告",
+      "published": "2026-02-05发布；所链网页03-04",
+      "observation_period": "截至2025年12月",
+      "evidence_type": "官方调查",
+      "url": "https://www3.cnnic.cn/n4/2026/0304/c88-11549.html",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S14",
+      "title": "人民日报海外版：老年网民规模",
+      "published": "2026-04-13",
+      "observation_period": "引用CNNIC 2025年末数据",
+      "evidence_type": "媒体转引官方调查",
+      "url": "https://paper.people.com.cn/rmrbhwb/pc/attachement/202604/13/a157bcc0-d69c-4d87-a8b3-6d50a574de31.pdf",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S15",
+      "title": "界面新闻：在么在么社区试点调查",
+      "published": "2026-05",
+      "observation_period": "杭州社区早期试用",
+      "evidence_type": "记者采访／现场案例",
+      "url": "https://m.jiemian.com/article/14509870.html",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S16",
+      "title": "上城发布：在么在么社区落地",
+      "published": "2026-05-24",
+      "observation_period": "社区应用案例",
+      "evidence_type": "地方发布转载",
+      "url": "https://m.thepaper.cn/newsDetail_forward_33224925",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S17",
+      "title": "南都：在么在么新功能与采购模式采访",
+      "published": "2026-10-22",
+      "observation_period": "企业当时披露",
+      "evidence_type": "媒体采访，采购与价格为企业口径",
+      "url": "https://finance.eastmoney.com/a/202610223904531651.html",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S18",
+      "title": "蓝鲸：在么在么用户与商业化采访",
+      "published": "2026-10-22",
+      "observation_period": "企业当时披露",
+      "evidence_type": "媒体采访，规模未审计",
+      "url": "https://www.lanjinger.com/d/1792587702653513101",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S19",
+      "title": "Storyworth官方价格帮助页",
+      "published": "2026-09-10更新",
+      "observation_period": "核查时产品价格",
+      "evidence_type": "产品官方说明",
+      "url": "https://help.storyworth.com/en_US/book-pricing",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S20",
+      "title": "Heward等：数字怀旧干预与照护机构社交的范围综述",
+      "published": "2026-09-24在线",
+      "observation_period": "16项研究／365名参与者",
+      "evidence_type": "同行评议综述，在线优先",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42782115/",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S21",
+      "title": "Yang等：整合式怀旧与老年抑郁系统综述及meta分析",
+      "published": "2026-09-29在线",
+      "observation_period": "既有干预研究",
+      "evidence_type": "同行评议综述，在线优先",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42808214/",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S22",
+      "title": "陈倩、彭希哲：老年居民消费结构与年龄别差异",
+      "published": "2026-10-19官网发布；期刊2026年第4期",
+      "observation_period": "CFPS 2020，辅以2018",
+      "evidence_type": "学术研究的院方发布",
+      "url": "https://ageing.fudan.edu.cn/20/29/c51445a794665/page.htm",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S23",
+      "title": "复旦与腾讯：AI向善语料库学术开放计划",
+      "published": "2025-07-09",
+      "observation_period": "申请与数据使用规则；本次复核",
+      "evidence_type": "项目主办方公告",
+      "url": "https://ageing.fudan.edu.cn/51/b9/c51431a741817/page.htm",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S24",
+      "title": "国家档案局：推进人工智能在档案行业应用的意见解读",
+      "published": "2026-04-13",
+      "observation_period": "档案AI应用与治理要求",
+      "evidence_type": "官方政策解读",
+      "url": "https://www.saac.gov.cn/daj/yaow/202604/da31545521874292ab14de024e91ce35.shtml",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S25",
+      "title": "国家图书馆：中国记忆项目介绍",
+      "published": "页面未标统一发布日期；10-27复核",
+      "observation_period": "持续性项目，非2026新增统计",
+      "evidence_type": "项目官方介绍",
+      "url": "https://memory.nlc.cn/about",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S26",
+      "title": "Google DeepMind：Project Genie",
+      "published": "2026-01-29",
+      "observation_period": "发布时原型能力",
+      "evidence_type": "研发机构产品公告",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S27",
+      "title": "美国社会保障署：2026年受托人报告",
+      "published": "2026-06-09",
+      "observation_period": "2026年精算预测，非实际耗尽",
+      "evidence_type": "官方预测",
+      "url": "https://www.ssa.gov/news/en/press/releases/2026-06-09.html",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S28",
+      "title": "Eurostat：Demography of Europe 2026",
+      "published": "2026版",
+      "observation_period": "主要人口结构为2025-01-01",
+      "evidence_type": "官方统计",
+      "url": "https://ec.europa.eu/eurostat/web/interactive-publications/demography-2026",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S29",
+      "title": "日本总务省统计局：统计专题No.149",
+      "published": "2026-09-20",
+      "observation_period": "2026-09-15人口推计",
+      "evidence_type": "官方统计",
+      "url": "https://www.stat.go.jp/data/topics/topi1490.html",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S30",
+      "title": "美国人口普查局：老年人口增长",
+      "published": "2025-06-26",
+      "observation_period": "2024年人口估计；本版明确保留旧期",
+      "evidence_type": "官方统计",
+      "url": "https://www.census.gov/newsroom/press-releases/2025/older-adults-outnumber-children.html",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S31",
+      "title": "国家医保局：长期护理服务计划管理",
+      "published": "2026-09-24",
+      "observation_period": "服务执行与管理",
+      "evidence_type": "官方业务信息",
+      "url": "https://www.nhsa.gov.cn/art/2026/9/24/art_14_22345.html",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S32",
+      "title": "国家医保局：长期护理服务月度记录",
+      "published": "2026-10-06",
+      "observation_period": "服务记录与追溯",
+      "evidence_type": "官方业务信息",
+      "url": "https://www.nhsa.gov.cn/art/2026/10/6/art_14_22908.html",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S33",
+      "title": "雄安新区：长期护理保险落地",
+      "published": "2026-10-12",
+      "observation_period": "当地实施时间表",
+      "evidence_type": "地方政府",
+      "url": "https://www.xiongan.gov.cn/20261012/1c621c151d104cfe839de8c9485d4654/c.html",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S34",
+      "title": "福建省政府：厦门长护险实施",
+      "published": "2026-10-11",
+      "observation_period": "当地参保与待遇规则",
+      "evidence_type": "地方政府",
+      "url": "https://www.fj.gov.cn/xwdt/mszx/202610/t20261011_7223404.htm",
+      "checked_on": "2026-10-27"
+    },
+    {
+      "id": "S35",
+      "title": "CNNIC生成式人工智能应用发展报告（2026）",
+      "published": "2026-09-29发布；官网10-08",
+      "observation_period": "截至2026年上半年；全国而非老年分组",
+      "evidence_type": "官方研究测算",
+      "url": "https://www3.cnnic.cn/n4/2026/1008/c88-11704.html",
+      "checked_on": "2026-10-27"
+    }
+  ],
+  "previous_sha256": {
+    "index.html": "fa72c95721df1135025891b13e61e0b3892b1b61577002cd0e4d0b0e61137741",
+    "brief.html": "ac61df2d0474b6eaeca8a09de0e358efa8c4050c6a446b1286b95e34ca2f1fe6"
+  }
+}

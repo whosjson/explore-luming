@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="中国银发经济全景研究的八页研究简报：核心结论、支付断层、商业验证、AI边界、国际比较与合作研究议程。">
+<title>中国银发经济研究简报 · 8页</title>
+<style>
+  :root{
+    --paper:#f2f0eb; --sheet:#fffefa; --ink:#1b1d21; --soft:#4f535a; --muted:#898b90;
+    --line:#ded9cf; --line-strong:#c9c2b5; --accent:#b8392c; --accent-deep:#8e271e;
+    --accent-wash:#f6e9e5; --good:#2f7354; --warn:#a87925; --blue:#365f86;
+    --serif:"Songti SC","STSongti-SC-Regular","Noto Serif SC","Source Han Serif SC","SimSun",serif;
+    --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+    --shadow:0 2px 4px rgba(30,27,22,.04),0 22px 55px -34px rgba(30,27,22,.34);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .view-shell{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .view-inner{max-width:920px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .view-label{font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+  .view-tab{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:7px;border:1px solid var(--line);background:var(--sheet);text-decoration:none;color:var(--soft);font-size:12.5px;font-weight:650}
+  .view-tab:hover{border-color:var(--accent);color:var(--accent)}
+  .view-tab.current{background:var(--ink);border-color:var(--ink);color:var(--sheet);pointer-events:none}
+  .view-tab small{font-size:10px;opacity:.7;font-weight:500}
+  .deck{max-width:920px;margin:30px auto 70px;padding:0 20px;counter-reset:page}
+  .sheet{counter-increment:page;position:relative;min-height:1040px;margin:0 0 28px;padding:62px 64px 54px;background:var(--sheet);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  .sheet::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--accent),var(--accent-deep) 33%,var(--ink) 33%,var(--ink) 100%)}
+  .running{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:38px;padding-bottom:12px;border-bottom:1px solid var(--line);font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+  .running b{color:var(--accent);font-weight:750}
+  .page-no{position:absolute;right:60px;bottom:28px;color:var(--muted);font-size:11px;letter-spacing:.08em;font-variant-numeric:tabular-nums}
+  .page-no::before{content:counter(page,decimal-leading-zero) " / 08"}
+  h1,h2,h3{font-family:var(--serif);margin:0;color:var(--ink)}
+  h1{font-size:clamp(3rem,7.6vw,5.5rem);line-height:1.02;letter-spacing:.01em;max-width:none;text-wrap:balance}
+  h2{font-size:clamp(2rem,5vw,3.15rem);line-height:1.13;letter-spacing:.01em;max-width:18ch}
+  h3{font-size:1.22rem;line-height:1.35;margin:28px 0 10px}
+  p{font-size:15px;line-height:1.72;color:var(--soft);margin:0 0 1em;max-width:68ch}
+  strong{color:var(--ink)}
+  .eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:750;margin-bottom:13px}
+  .lede{font-family:var(--serif);font-size:1.15rem;line-height:1.72;color:var(--soft);max-width:55ch;margin-top:18px}
+  .cover{display:grid;grid-template-rows:auto 1fr auto}
+  .cover-mark{position:absolute;right:-64px;top:145px;width:350px;height:350px;border:1px solid var(--line);border-radius:50%}
+  .cover-mark::before,.cover-mark::after{content:"";position:absolute;border-radius:50%;border:1px solid var(--line)}
+  .cover-mark::before{inset:54px}.cover-mark::after{inset:112px;background:var(--accent-wash);border-color:transparent}
+  .cover-main{position:relative;z-index:1;align-self:center}
+  .cover-title{width:min(100%,760px)}
+  .cover-title .title-line{display:block;white-space:nowrap}
+  .cover-title .title-line-secondary{margin-top:.12em;font-size:.9em;letter-spacing:.18em}
+  .title-accent{color:var(--accent)}
+  .cover-dek{font-family:var(--serif);font-size:1.45rem;line-height:1.5;max-width:24ch;margin:25px 0;color:var(--soft)}
+  .cover-meta{display:grid;grid-template-columns:1fr 1fr;gap:22px;border-top:1px solid var(--line-strong);padding-top:18px;max-width:630px}
+  .meta-k{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:5px}
+  .meta-v{font-size:13px;line-height:1.5;color:var(--ink)}
+  .thesis{margin:30px 0;padding:18px 0 18px 24px;border-left:4px solid var(--accent);font-family:var(--serif);font-size:1.32rem;line-height:1.55;color:var(--ink);max-width:60ch}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);margin:30px 0;border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line-strong)}
+  .stat{padding:18px 16px 18px 0;border-right:1px solid var(--line)}
+  .stat:not(:first-child){padding-left:16px}.stat:last-child{border-right:0}
+  .stat-n{font-size:1.75rem;font-weight:780;letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:var(--ink);line-height:1.05}
+  .stat-u{font-size:.75rem;margin-left:2px;color:var(--soft)}
+  .stat-l{font-size:11px;line-height:1.45;color:var(--muted);margin-top:8px}
+  .points{display:grid;grid-template-columns:1fr 1fr;gap:0 26px;border-top:1px solid var(--line-strong);margin-top:25px}
+  .point{display:grid;grid-template-columns:30px 1fr;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .point-n{font-family:var(--serif);font-size:1.1rem;color:var(--accent);font-weight:750}
+  .point h3{font-family:var(--sans);font-size:14px;margin:0 0 4px}
+  .point p{font-size:12.8px;line-height:1.58;margin:0}
+  .matrix{display:grid;grid-template-columns:150px 1fr 1fr;margin:26px 0;border:1px solid var(--line-strong)}
+  .cell{min-height:108px;padding:15px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-size:12.5px;line-height:1.55;color:var(--soft)}
+  .cell:nth-child(3n){border-right:0}.cell:nth-last-child(-n+3){border-bottom:0}
+  .cell.head{min-height:auto;background:#f6f3ed;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .cell.side{font-weight:700;color:var(--ink);background:#faf8f3}
+  .cell.gap{background:var(--accent-wash);box-shadow:inset 4px 0 0 var(--accent)}
+  .payer-line{display:grid;grid-template-columns:repeat(5,1fr);margin:26px 0 12px;border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line-strong)}
+  .payer{padding:17px 12px;text-align:center;border-right:1px solid var(--line)}.payer:last-child{border-right:0}
+  .payer b{display:block;font-size:12px}.payer span{display:block;font-size:10.5px;color:var(--muted);margin-top:4px;line-height:1.35}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:25px}
+  .column{border-top:3px solid var(--ink);padding-top:15px}.column.accent{border-color:var(--accent)}
+  .column h3{margin:0 0 12px}.column ul{list-style:none;margin:0;padding:0}
+  .column li{padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.55;color:var(--soft)}
+  .column li:last-child{border-bottom:0}.column li b{display:block;margin-bottom:2px}
+  .proof{display:flex;align-items:center;gap:8px;margin-top:5px;font-size:10.5px;color:var(--muted)}
+  .badge{display:inline-flex;padding:3px 7px;border-radius:4px;color:#fff;font-size:9.5px;font-weight:750;letter-spacing:.06em;text-transform:uppercase}
+  .b4{background:var(--good)}.b3{background:var(--blue)}.b2{background:var(--warn)}.b1{background:#796e60}
+  .logic{margin:28px 0;border-top:1px solid var(--line-strong)}
+  .logic-row{display:grid;grid-template-columns:135px 1fr 110px;gap:18px;align-items:center;padding:17px 0;border-bottom:1px solid var(--line)}
+  .logic-k{font-weight:700;font-size:13px}.logic-v{font-size:12.5px;line-height:1.55;color:var(--soft)}
+  .logic-state{font-size:10.5px;text-align:right;color:var(--muted)}
+  .logic-state b{display:inline-block;padding:4px 7px;border-radius:4px;background:var(--accent-wash);color:var(--accent)}
+  .ladder{margin:26px 0;border-left:2px solid var(--line-strong)}
+  .rung{position:relative;padding:5px 0 22px 28px}
+  .rung::before{content:"";position:absolute;left:-7px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--sheet);border:2px solid var(--accent)}
+  .rung h3{font-family:var(--sans);font-size:14px;margin:0 0 4px}.rung p{font-size:12.5px;line-height:1.55;margin:0}
+  .rung .level{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:3px}
+  .countries{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:28px 0;border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line-strong)}
+  .country{padding:18px 15px;border-right:1px solid var(--line)}.country:last-child{border-right:0}
+  .country h3{margin:0 0 10px;font-size:1.12rem}.country .model{font-size:11px;color:var(--accent);font-weight:700;line-height:1.4;margin-bottom:9px}
+  .country p{font-size:11.8px;line-height:1.55;margin:0}
+  .research-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}
+  .rq{padding:15px 16px;border:1px solid var(--line);background:#fbf9f4}
+  .rq b{display:block;font-family:var(--serif);font-size:1.02rem;margin-bottom:5px}.rq p{font-size:12px;line-height:1.5;margin:0}
+  .pilot{margin:24px 0;padding:22px 24px;background:var(--ink);color:var(--sheet)}
+  .pilot .eyebrow{color:#ef8b7e}.pilot h3{color:#fff;margin:0 0 9px;font-size:1.35rem}.pilot p{color:#d9d6cf;font-size:13px;line-height:1.6;margin:0}
+  .pilot-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#444;border-top:1px solid #555;margin-top:17px}
+  .pilot-step{background:var(--ink);padding:13px 10px 4px;font-size:10.5px;line-height:1.45;color:#c8c5bd}.pilot-step b{display:block;color:#fff;font-size:11.5px;margin-bottom:4px}
+  .caveat{margin:24px 0;padding:15px 18px;border:1px solid color-mix(in srgb,var(--warn) 45%,var(--line));background:#fbf6e9;font-size:12.5px;line-height:1.6;color:var(--soft)}
+  .caveat b{color:var(--warn)}
+  .source{font-size:10.5px;line-height:1.55;color:var(--muted);margin-top:18px}.source a{color:var(--accent);text-decoration:none;border-bottom:1px dotted var(--accent)}
+  .deep-link{display:inline-flex;align-items:center;gap:7px;margin-top:18px;padding:7px 11px;border:1px solid var(--line-strong);text-decoration:none;font-size:11.5px;color:var(--soft);background:#faf8f3}
+  .deep-link:hover{border-color:var(--accent);color:var(--accent)}
+  @media (max-width:760px){
+    .deck{padding:0 10px;margin-top:15px}.sheet{min-height:0;padding:38px 25px 58px;margin-bottom:14px}
+    .running{margin-bottom:28px}.page-no{right:24px}.cover-mark{display:none}
+    h1{font-size:clamp(2.35rem,11.5vw,3.4rem)}.cover-title .title-line-secondary{letter-spacing:.12em}
+    .stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+    .points,.split,.research-grid,.cover-meta{grid-template-columns:1fr}
+    .matrix{grid-template-columns:90px minmax(150px,1fr) minmax(150px,1fr);max-width:100%;overflow-x:auto}
+    .payer-line{grid-template-columns:1fr 1fr}.payer{border-bottom:1px solid var(--line)}.payer:nth-child(2n){border-right:0}.payer:last-child{grid-column:1/-1;border-bottom:0}
+    .logic-row{grid-template-columns:1fr;gap:5px}.logic-state{text-align:left}
+    .countries{grid-template-columns:1fr 1fr}.country:nth-child(2){border-right:0}.country:nth-child(-n+2){border-bottom:1px solid var(--line)}
+    .pilot-steps{grid-template-columns:1fr 1fr}
+  }
+  @media print{
+    @page{size:A4;margin:0}
+    body{background:#fff}.view-shell{display:none}.deck{max-width:none;margin:0;padding:0}
+    .sheet{width:210mm;min-height:297mm;margin:0;padding:18mm 17mm 15mm;border:0;box-shadow:none;break-after:page;page-break-after:always}
+    .sheet:last-child{break-after:auto;page-break-after:auto}.deep-link{display:none}
+  }
+</style>
+</head>
+<body>
+<header class="view-shell">
+  <nav class="view-inner" aria-label="报告版本">
+    <span class="view-label">选择阅读版本</span>
+    <a class="view-tab" href="./index.html">完整报告 <small>16模块</small></a>
+    <a class="view-tab current" href="./brief.html" aria-current="page">研究简报 <small>当前页 · 8页</small></a>
+  </nav>
+</header>
+
+<main class="deck">
+  <section class="sheet cover" id="p1">
+    <div class="running"><b>China Silver Economy 2026</b><span>研究简报 · 独立页面</span></div>
+    <div class="cover-mark" aria-hidden="true"></div>
+    <div class="cover-main">
+      <div class="eyebrow">Eight-page research brief</div>
+      <h1 class="cover-title"><span class="title-line">中国<span class="title-accent">银发经济</span></span><span class="title-line title-line-secondary">全景研究</span></h1>
+      <div class="cover-dek">从“人口红利叙事”回到支付、供给、制度与人的主体性</div>
+      <div class="thesis">核心判断：银发经济不是一个可用“老年人口 × 客单价”直接估算的单一市场，而是人口老龄化推动的家庭、服务、支付与治理体系重构。</div>
+      <div class="cover-meta">
+        <div><div class="meta-k">研究人</div><div class="meta-v"><strong>路明</strong><br>159 0571 3399</div></div>
+        <div><div class="meta-k">使用方式</div><div class="meta-v">本页用于10分钟快速阅读；数据、案例和文献底稿请进入完整报告。</div></div>
+        <div><div class="meta-k">研究性质</div><div class="meta-v">战略与行业桌面研究，不是学术论文、医学研究或官方统计报告。</div></div>
+        <div><div class="meta-k">数据边界</div><div class="meta-v">数据截至2026年7月；优先采用官方公报、审计财报与同行评议研究。</div></div>
+      </div>
+    </div>
+    <a class="deep-link" href="./index.html#exec">进入完整报告摘要 →</a>
+    <div class="page-no"></div>
+  </section>
+
+  <section class="sheet" id="p2">
+    <div class="running"><b>01 · 基本盘</b><span>人口确定性，不等于需求同质性</span></div>
+    <div class="eyebrow">What is certain</div>
+    <h2>老龄化确定，银发需求却高度分化</h2>
+    <p class="lede">年龄只是入口变量。真正决定需求、支付与服务选择的，是健康状态、现金流、资产、城乡位置、家庭支持和数字能力。</p>
+    <div class="stats">
+      <div class="stat"><div class="stat-n">3.23<span class="stat-u">亿</span></div><div class="stat-l">2025年末60岁及以上人口，占23.0%</div></div>
+      <div class="stat"><div class="stat-n">2.24<span class="stat-u">亿</span></div><div class="stat-l">65岁及以上人口，占15.9%</div></div>
+      <div class="stat"><div class="stat-n">3,500<span class="stat-u">万</span></div><div class="stat-l">失能及部分失能老人常用官方调查口径</div></div>
+      <div class="stat"><div class="stat-n">3.2<span class="stat-u">亿</span></div><div class="stat-l">2026年上半年长护险参保覆盖；覆盖不等于待遇</div></div>
+    </div>
+    <div class="points">
+      <div class="point"><div class="point-n">01</div><div><h3>不存在一个统一“银发消费者”</h3><p>60岁的健康退休者、80岁的独居老人和失智家庭不是同一市场，不能只按年龄做用户画像。</p></div></div>
+      <div class="point"><div class="point-n">02</div><div><h3>总市场规模不能简单相加</h3><p>老年全部消费、养老服务、医疗、长期照护和银发科技使用不同边界，远期预测也不等于当期收入。</p></div></div>
+      <div class="point"><div class="point-n">03</div><div><h3>最重要的变量是支付方</h3><p>老人使用、子女付费、政府购买、医保或长护险支付，会产生完全不同的产品和单位经济。</p></div></div>
+      <div class="point"><div class="point-n">04</div><div><h3>地域差异不能只看人口密度</h3><p>省域老龄化、养老金、家庭结构和服务网络差异很大，供给必须按地区重新校准。</p></div></div>
+    </div>
+    <div class="caveat"><b>证据边界：</b>“3500万”来自较窄的生活自理能力口径；使用IADL等更宽定义时结果会更高。不同口径不能直接相加。</div>
+    <div class="source">来源：<a href="https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html" target="_blank" rel="noopener">国家统计局2025年人口数据</a>；<a href="https://www.nhsa.gov.cn/art/2026/7/9/art_14_21357.html" target="_blank" rel="noopener">国家医保局长期护理保险进展</a>。</div>
+    <a class="deep-link" href="./index.html#m1">查看全文：模块1 基本盘与省域地图 →</a>
+    <div class="page-no"></div>
+  </section>
+
+  <section class="sheet" id="p3">
+    <div class="running"><b>02 · 需求与支付</b><span>谁使用，谁决定，谁付钱</span></div>
+    <div class="eyebrow">Demand × payer</div>
+    <h2>中国的关键断层，在中间层失能照护</h2>
+    <p class="lede">高净值家庭有自费方案，特困群体有基本兜底。最难覆盖的是高于救助线、又低于市场照护价格的家庭。</p>
+    <div class="matrix" role="table" aria-label="健康状态与支付能力矩阵">
+      <div class="cell head">健康状态</div><div class="cell head">中低收入 / 普通家庭</div><div class="cell head">中高收入 / 有保险</div>
+      <div class="cell side">自理<br><small>消费与参与</small></div><div class="cell">小额高频、健康管理、社交学习和家庭记忆；购买决策常受子女影响。</div><div class="cell">品质健康、旅居、财富与传承服务；高端供给并不稀缺。</div>
+      <div class="cell side">半失能<br><small>最大制度缝隙</small></div><div class="cell gap"><strong>重点缺口：</strong>养老金难覆盖市场化照护，家庭又未达到兜底条件；依赖子女、储蓄与长护险。</div><div class="cell">居家护理、辅助器具和短期托养有支付基础，但服务质量和连续性仍不稳定。</div>
+      <div class="cell side">重度失能 / 失智<br><small>刚性需求</small></div><div class="cell">家庭照护与公共支付承担主力；农村和低收入地区的可及性问题更突出。</div><div class="cell">专业护理与认知症照护需求真实，但高价机构仍需验证长期入住与家庭承受力。</div>
+    </div>
+    <div class="payer-line" aria-label="五类支付方">
+      <div class="payer"><b>老人本人</b><span>养老金<br>储蓄与资产</span></div>
+      <div class="payer"><b>成年子女</b><span>代际支付<br>共同决策</span></div>
+      <div class="payer"><b>长期护理保险</b><span>地区标准<br>服务目录</span></div>
+      <div class="payer"><b>政府与公益</b><span>兜底<br>购买服务</span></div>
+      <div class="payer"><b>商业保险</b><span>补充层<br>渗透有限</span></div>
+    </div>
+    <div class="thesis">商业机会不应先问“老人想不想要”，而应依次问：谁是使用者？谁参与决策？谁持续支付？支付标准能否覆盖真实交付成本？</div>
+    <div class="caveat"><b>不要误读：</b>报告对“中间层”规模的1.2–1.4亿估计是分析模型，不是官方统计。它的价值在提示结构性缺口，不能作为精确市场规模引用。</div>
+    <a class="deep-link" href="./index.html#m16">查看全文：模块16 需求分层与支付矩阵 →</a>
+    <div class="page-no"></div>
+  </section>
+
+  <section class="sheet" id="p4">
+    <div class="running"><b>03 · 供给与商业</b><span>床位不是答案，交付能力才是</span></div>
+    <div class="eyebrow">Supply & business proof</div>
+    <h2>照护人力是系统瓶颈，商业“跑通”必须打穿五道检验</h2>
+    <div class="split">
+      <div class="column accent">
+        <h3>供给侧真正缺什么</h3>
+        <ul>
+          <li><b>可持续的护理员队伍</b>低薪、高强度、高流失和晋升弱，比床位总数更直接限制扩容。</li>
+          <li><b>家庭照护者支持</b>家庭承担了大量隐形照护，却缺少喘息、培训、现金与社会保障支持。</li>
+          <li><b>服务质量与记录</b>长护险扩面后，价格、评估、服务包和质量问责必须同步建立。</li>
+          <li><b>城乡可及性</b>农村不能照搬城市机构模式，更多依赖公共购买、互助网络和县域服务组织。</li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>商业跑通的五道检验</h3>
+        <ul>
+          <li><b>利润口径</b>合并净利润，还是单店EBITDA或现金流平衡？</li>
+          <li><b>支付来源</b>去掉补贴与政府采购后，自费单元经济是否成立？</li>
+          <li><b>重复购买</b>周期复购，还是一次性预付和高额获客？</li>
+          <li><b>复制成本</b>单点能运营，不等于异地可复制。</li>
+          <li><b>证据强度</b>审计财报、企业自报和媒体估算必须分级。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="proof"><span class="badge b4">L4</span><span>上市审计 + 复购 + 可复制</span></div>
+    <div class="proof"><span class="badge b3">L3</span><span>品类或单点成立，但全成本或复制性待证</span></div>
+    <div class="proof"><span class="badge b2">L2</span><span>只有营收、用户、融资或入住数据</span></div>
+    <div class="proof"><span class="badge b1">L1/L0</span><span>高度依赖公共支付，或模式已发生重大失败</span></div>
+    <div class="thesis">目前更容易公开验证经营结果的，是家用医疗器械和持续复购耗材；重资产养老、社区居家服务和高端CCRC仍需区分单点运营、板块利润与长期现金流。</div>
+    <a class="deep-link" href="./index.html#m2">查看全文：模块2 商业模式验证 →</a>
+    <a class="deep-link" href="./index.html#m15">查看全文：模块15 照护人力经济学 →</a>
+    <div class="page-no"></div>
+  </section>
+
+  <section class="sheet" id="p5">
+    <div class="running"><b>04 · 银发科技与AI</b><span>从展示项目走向稳定能力</span></div>
+    <div class="eyebrow">Ability support first</div>
+    <h2>分水岭不是“用了AI”，而是支持了哪种真实能力</h2>
+    <p class="lede">判断银发科技，应先看功能需求、持续使用、支付与制度嵌入，再看模型、机器人或算法名称。</p>
+    <div class="logic">
+      <div class="logic-row"><div class="logic-k">安全监测与记录</div><div class="logic-v">跌倒、离床、生命体征、服务记录和调度，是现阶段证据相对充分的方向。</div><div class="logic-state"><b>优先验证</b></div></div>
+      <div class="logic-row"><div class="logic-k">康复与认知辅助</div><div class="logic-v">可提高训练反馈和筛查效率，但须区分医疗器械、临床证据和普通消费产品。</div><div class="logic-state"><b>场景限定</b></div></div>
+      <div class="logic-row"><div class="logic-k">陪伴与生命故事</div><div class="logic-v">存在情感和家庭价值假设；长期使用、真实影响、误导风险与付费仍缺中国家庭试点。</div><div class="logic-state"><b>需要研究</b></div></div>
+      <div class="logic-row"><div class="logic-k">数字永生 / AI复活</div><div class="logic-v">涉及身份替代、逝者权利、误导、隐私与长期运营风险，不应与普通回忆录混为一谈。</div><div class="logic-state"><b>高风险</b></div></div>
+    </div>
+    <h3>四步评价顺序</h3>
+    <div class="points">
+      <div class="point"><div class="point-n">1</div><div><h3>真实需求</h3><p>解决安全、自主、参与、照护还是尊严问题？</p></div></div>
+      <div class="point"><div class="point-n">2</div><div><h3>能力支持</h3><p>增强老人和照护者能力，还是制造新的依赖？</p></div></div>
+      <div class="point"><div class="point-n">3</div><div><h3>制度嵌入</h3><p>能否进入家庭、社区、医保、长护险或公共服务流程？</p></div></div>
+      <div class="point"><div class="point-n">4</div><div><h3>公平与退出</h3><p>是否扩大数字鸿沟，用户能否修改、导出和撤回？</p></div></div>
+    </div>
+    <div class="source">相关方向：<a href="https://ageing.fudan.edu.cn/ea/7f/c51445a780927/page.htm" target="_blank" rel="noopener">复旦老龄研究院关于银发科技“真实需求—能力支持—制度嵌入”的讨论</a>。</div>
+    <a class="deep-link" href="./index.html#m3">查看全文：模块3 政策与AI落地 →</a>
+    <a class="deep-link" href="./index.html#m6">查看全文：模块6 银发+AI投资尽调 →</a>
+    <div class="page-no"></div>
+  </section>
+
+  <section class="sheet" id="p6">
+    <div class="running"><b>05 · 口述史与国家记忆</b><span>先服务人，再讨论数据</span></div>
+    <div class="eyebrow">Life story as a research object</div>
+    <h2>生命故事的第一价值，是表达权与代际理解</h2>
+    <p class="lede">口述史不是天然可交易的数据资产，也缺少作为“世界模型训练金矿”的直接工程证据。更稳妥的起点，是老人、家庭与公共记忆。</p>
+    <div class="ladder">
+      <div class="rung"><div class="level">Level 1 · 个人</div><h3>讲述、整理与重新理解自己的人生</h3><p>尊重矛盾、沉默和主观记忆，不让AI自动补写“更顺畅的人生”。</p></div>
+      <div class="rung"><div class="level">Level 2 · 家庭</div><h3>形成可协商的代际记忆</h3><p>老人讲述、子女回应、双方共同决定版本、访问范围与保存期限。</p></div>
+      <div class="rung"><div class="level">Level 3 · 公共文化</div><h3>在授权基础上进入地方志、档案或国家记忆</h3><p>需要代表性采集、元数据、长期保存、权属与开放规则，不等同于商业训练语料。</p></div>
+      <div class="rung"><div class="level">Level 4 · AI数据</div><h3>训练与资产价值仍是待验证假设</h3><p>必须有任务、对照组、授权与收益机制；“真实数据重要”不能推出“口述史一定值钱”。</p></div>
+    </div>
+    <div class="pilot">
+      <div class="eyebrow">建议产品与研究切口</div>
+      <h3>从居住史进入生命史</h3>
+      <p>建筑与居住空间天然连接迁徙、住房制度、家庭关系与代际变化。以老人的居住经历为访谈线索，比从“请讲一生”开始更具体，也更能形成路明的独特研究与产品路径。</p>
+    </div>
+    <div class="caveat"><b>伦理底线：</b>分别取得老人和家庭成员同意；允许修改与撤回；明确AI生成标记；训练授权不得默认捆绑；“生命回顾”不等于心理治疗。</div>
+    <a class="deep-link" href="./index.html#m8">查看全文：模块8 AI传记与回忆录 →</a>
+    <a class="deep-link" href="./index.html#m13">查看全文：模块13 地方志与档案治理 →</a>
+    <div class="page-no"></div>
+  </section>
+
+  <section class="sheet" id="p7">
+    <div class="running"><b>06 · 国际模式</b><span>中国不能复制任何一个单一模板</span></div>
+    <div class="eyebrow">Four ageing regimes</div>
+    <h2>日本、美国、欧洲与中国，差别首先在制度基础</h2>
+    <div class="countries">
+      <div class="country"><h3>日本</h3><div class="model">介护保险 + 社区整合照护</div><p>国家主导、分级给付、居家优先，并通过延迟就业和技术补人力。制度成熟，但财政与护理员供给持续承压。</p></div>
+      <div class="country"><h3>美国</h3><div class="model">强市场 + 弱公共长照</div><p>私人退休资产和高端产业发达，Medicaid兜底贫困者；缺少全国性长护险，中间层风险突出。</p></div>
+      <div class="country"><h3>欧洲</h3><div class="model">福利制度内部三分</div><p>北欧税收普惠、大陆社会保险、南欧家庭与移民照护并存。共同挑战是延迟退休、财政与照护人力。</p></div>
+      <div class="country"><h3>中国</h3><div class="model">未富先老 + 家庭主义 + 制度扩容</div><p>老龄化速度快、城乡与养老金差异大，长护险正在全国推进，家庭仍承担主要照护责任。</p></div>
+    </div>
+    <h3>对中国更可行的是混合路线</h3>
+    <div class="points">
+      <div class="point"><div class="point-n">A</div><div><h3>学日本的分级与社区整合</h3><p>但不能照搬其缴费能力和财政水平。</p></div></div>
+      <div class="point"><div class="point-n">B</div><div><h3>学德国的长期护理保险</h3><p>同时提前处理费率上升、部分保险与家庭现金支持。</p></div></div>
+      <div class="point"><div class="point-n">C</div><div><h3>学美国的产品和养老金工具</h3><p>但不能复制“先耗尽资产再兜底”的长照路径。</p></div></div>
+      <div class="point"><div class="point-n">D</div><div><h3>保留中国家庭和社区优势</h3><p>同时把家庭照护者正式纳入支持与保障体系。</p></div></div>
+    </div>
+    <div class="thesis">中国的核心任务不是选择“市场还是政府”，而是建立政府保基本、保险分担风险、家庭获得支持、市场提供分层服务的组合。</div>
+    <a class="deep-link" href="./index.html#m14">查看全文：模块14 四种老龄化模式对比 →</a>
+    <div class="page-no"></div>
+  </section>
+
+  <section class="sheet" id="p8">
+    <div class="running"><b>07 · 合作研究议程</b><span>把行业判断变成可检验问题</span></div>
+    <div class="eyebrow">From desk research to field study</div>
+    <h2>下一步不是再加模块，而是做一手研究</h2>
+    <p class="lede">现报告的价值是建立问题地图；它仍缺代表性访谈、微观数据、服务试点、因果识别和跨地区复核，因此不能替代学术研究。</p>
+    <div class="research-grid">
+      <div class="rq"><b>Q1 · 家庭如何共同决策？</b><p>区分老人使用、子女支付、代际协商与冲突，建立家庭而非单一个体的决策模型。</p></div>
+      <div class="rq"><b>Q2 · 长护险扩面后供给是否改善？</b><p>比较地区价格、护理员留存、服务质量、城乡可及性和家庭照护负担。</p></div>
+      <div class="rq"><b>Q3 · 银发科技支持了哪种能力？</b><p>评估长期使用、真实结果、退出机制、数字鸿沟和制度嵌入。</p></div>
+      <div class="rq"><b>Q4 · 生命故事如何连接个人、家庭与公共记忆？</b><p>研究访谈方法、AI介入边界、分级授权、长期保存与可持续交付。</p></div>
+    </div>
+    <div class="pilot">
+      <div class="eyebrow">建议首个合作试点</div>
+      <h3>“从居住史进入生命史”家庭记忆研究</h3>
+      <p>用10–15个家庭、老人—成年子女配对访谈，在2–3个月内验证访谈方法、叙事差异、AI错误、授权机制、家庭体验和交付成本。第一阶段不承诺治疗效果，也不预设商业规模。</p>
+      <div class="pilot-steps">
+        <div class="pilot-step"><b>01 · 研究设计</b>样本、访谈提纲、知情同意与退出机制</div>
+        <div class="pilot-step"><b>02 · 配对访谈</b>老人和成年子女分别讲述，再共同协商版本</div>
+        <div class="pilot-step"><b>03 · AI辅助</b>只做转写、索引、编辑建议，并记录全部错误</div>
+        <div class="pilot-step"><b>04 · 评估产出</b>方法论文、伦理协议、案例样本与产品原型</div>
+      </div>
+    </div>
+    <h3>合作分工假设</h3>
+    <p><strong>高校与研究团队：</strong>理论框架、研究设计、伦理、抽样和分析。<br><strong>路明：</strong>空间与居住叙事方法、产品原型、项目执行、访谈组织和可视化交付。</p>
+    <div class="caveat"><b>给合作方的诚实表述：</b>这是一份独立桌面研究和待检验假设的集合，不是已经完成的学术结论。希望合作方首先批评研究问题与方法，再决定是否进入试点。</div>
+    <div class="source">完整证据底稿包括：16个模块、74条高风险论断核验、30位专家、30本著作和40篇论文。研究方向参考：<a href="https://ageing.fudan.edu.cn/b4/c5/c51432a767173/page.htm" target="_blank" rel="noopener">复旦老龄研究院 Silver-X Lab</a>。</div>
+    <a class="deep-link" href="./index.html">进入完整报告首页 →</a>
+    <div class="page-no"></div>
+  </section>
+</main>
+</body>
+</html>
