@@ -335,6 +335,88 @@ button.desk-pin{cursor:pointer;color:var(--ink);font-family:var(--sans)}
   .desk-scene [data-depth],.desk-landscape{transform:none!important;opacity:1!important}
   .chapter-hills{display:none}
 }
+/* Activity prints, inside the Profile chapter. */
+.outings{grid-column:1/-1;min-width:0;border-top:1px solid var(--hair);padding-top:clamp(24px,3vw,42px);margin-top:clamp(12px,2.5vw,34px);--across:5}
+.outings [hidden]{display:none!important}
+.outings-jump{display:inline-flex;align-items:center;gap:.6em;min-height:40px;font-size:14px;font-weight:600;color:var(--deep);border-bottom:1px solid var(--hair);margin-top:18px}
+.outings-jump:hover{border-color:currentColor}
+.outings-title{display:flex;align-items:baseline;justify-content:space-between;gap:8px 24px;flex-wrap:wrap}
+.outings-title h3{font:650 clamp(29px,2.6vw,40px)/1.3 var(--serif);letter-spacing:-.04em;margin:0}
+.outings-title p{font-size:15px;line-height:1.9;color:#414e41;text-wrap:pretty}
+.outings button{cursor:pointer;border:0;background:none;color:inherit;padding:0}
+.outings-tabs{display:flex;align-items:center;flex-wrap:wrap;column-gap:clamp(16px,2.3vw,36px);margin:20px 0 8px;border-bottom:1px solid var(--hair)}
+.outings-tabs button{position:relative;font:500 14px/1.5 var(--sans);min-height:45px;white-space:nowrap;color:#525e50}
+.outings-tabs button[aria-pressed="true"],.outings-tabs button:hover{color:var(--deep)}
+.outings-tabs button[aria-pressed="true"]{font-weight:700}
+.outings-tabs button[aria-pressed="true"]:after{content:'';position:absolute;bottom:-1px;left:0;right:0;border-bottom:2px solid}
+.outings-total{margin-left:auto;font:600 13px/1.5 var(--mono);color:var(--orange)}
+.outings-list{margin:0;list-style:none;padding:28px 4px 10px;display:grid;grid-template-columns:repeat(var(--across),minmax(0,1fr));gap:38px clamp(17px,2.4vw,36px)}
+.outings-list a{display:block;text-align:center}
+.outing-print{position:relative;display:block;transform:rotate(var(--tilt,-1.45deg));padding:clamp(4px,.48vw,7px);background:#fffcf5;box-shadow:0 1px 3px #37290f29,1px 7px 14px -6px #38291050;transition:transform .22s ease,box-shadow .22s ease}
+.outing-print:after{content:'';width:33%;height:5.5%;position:absolute;left:33%;top:-2%;background:repeating-linear-gradient(97deg,#c1a46514 0 1px,transparent 1px 4px),#e4d7afbb;transform:rotate(-4deg);box-shadow:0 1px 1px #37290f14}
+.outings-list li:nth-child(even){--tilt:1.25deg}
+.outings-list li:nth-child(3n){--tilt:-.55deg}
+.outings-list li:nth-child(even) .outing-print:after{transform:rotate(5deg)}
+.outing-print img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;background:#f3efe5}
+.outings-list strong{display:block;margin-top:18px;font:650 clamp(16px,1.38vw,21px)/1.4 var(--serif);text-wrap:balance}
+.outings-list strong span,.outing-viewer h4 span{display:inline-block}
+.outing-meta{display:block;margin-top:5px;color:#56614e;font-size:13px;line-height:1.5}
+.outings-list a:focus-visible .outing-print{transform:rotate(0)}
+@media(hover:hover){.outings-list a:hover .outing-print{transform:translateY(-5px);box-shadow:0 1px 3px #37290f29,2px 10px 23px -7px #38291070}}
+button.outings-more{display:flex;gap:12px;align-items:center;margin:14px auto 0;padding:10px 8px;font-size:14px;line-height:1.6;font-weight:600;color:var(--deep);border-bottom:1px solid var(--hair)}
+button.outings-more:hover{border-color:currentColor}
+.outings-more:after{content:"↓";font:18px/1 var(--mono)}
+.outings-more[aria-expanded="true"]:after{content:"↑"}
+html:has(.outing-viewer[open]){overflow:hidden}
+.outing-viewer{margin:auto;position:fixed;border:0;padding:0;color:var(--ink);background:var(--paper);max-width:94vw;max-height:94vh;max-height:94dvh;overflow:auto;overscroll-behavior:contain;box-shadow:0 20px 80px #10151260}
+.outing-viewer::backdrop{background:#101c17cf}
+.outing-viewer[open]{display:grid;grid-template-columns:auto minmax(240px,338px);align-items:stretch}
+.outing-art{display:grid;place-items:center;background:#151c18;min-width:0;touch-action:pan-y pinch-zoom}
+.outing-art img{display:block;height:min(88vh,910px,84vw);height:min(88dvh,910px,84vw);width:auto;max-width:100%;object-fit:contain}
+.outing-info{display:flex;flex-direction:column;justify-content:center;gap:32px;padding:65px 30px 38px;align-self:center}
+.outing-when,.outing-counter{color:var(--orange);font:600 14px/1.4 var(--mono)}
+.outing-viewer h4{font:650 clamp(24px,2.1vw,30px)/1.35 var(--serif);margin:12px 0}
+.outing-story{font:15px/1.9 var(--sans);color:#3b493e}
+.outing-controls{display:flex;gap:18px;align-items:center}
+.outing-controls button,button.outing-close{width:44px;height:44px;border:1px solid var(--hair);border-radius:50%;font:22px/1 var(--sans);background:var(--paper);display:grid;place-items:center}
+button.outing-close{position:absolute;top:10px;right:10px;border:0;font-size:27px}
+.outing-controls button:hover,button.outing-close:hover{background:var(--ink);color:var(--white)}
+@media(max-width:1050px){.outings{--across:4}}
+@media(max-width:800px){.outings{--across:3}}
+@media(max-width:620px){
+  .outings{--across:2}
+  .outings-title p{font-size:14px}
+  .outings-tabs{column-gap:0;justify-content:space-between;margin:12px 0 0}
+  .outings-tabs button{font-size:clamp(12px,3.31vw,14px)}
+  .outings-total{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .outings-list{row-gap:29px}
+  .outings-list strong{margin-top:14px}
+  .outing-meta{font-size:12px}
+  .outings-jump{margin:4px 0 0}
+}
+@media(max-width:670px) and (orientation:portrait){
+  .outing-viewer[open]{grid-template-columns:minmax(0,1fr);width:min(94vw,470px)}
+  .outing-art img{height:min(62vh,151vw);height:min(62dvh,151vw,94dvh - 226px)}
+  .outing-info{gap:12px;padding:15px 20px 13px}
+  .outing-when{font-size:12px}
+  .outing-viewer h4{margin:4px 0;font-size:clamp(18px,5.65vw,22px)}
+  .outing-story{font-size:14px;line-height:1.6}
+  .outing-controls{justify-content:space-between}
+  button.outing-close{position:relative;grid-column:1;grid-row:2;align-self:start;justify-self:end;top:5px;right:5px;font-size:23px}
+  .outing-info{grid-column:1;grid-row:2}
+  .outing-viewer h4,.outing-when{padding-right:28px}
+}
+@media(max-width:374px){
+  .outings-tabs button{min-width:40px;font-size:14px}
+  .outings-tabs button span{display:none}
+}
+@media(max-height:480px) and (orientation:landscape){
+  .outing-info{padding:42px 18px 16px;gap:10px}
+  .outing-story{font-size:13px;line-height:1.5}
+  .outing-viewer h4{margin:6px 0;font-size:20px}
+}
+@media(prefers-reduced-motion:reduce){.outing-print{transition:none}}
+
 </style>
 </head>
 <body class="grain">
@@ -510,6 +592,7 @@ button.desk-pin{cursor:pointer;color:var(--ink);font-family:var(--sans)}
 <p>如果你也喜欢托尔金，可以试试我做的《精灵宝钻》。走到天鹅港的时候，你手里有一面盾牌。试着把它放低一点，你就能看清对岸的人了。</p>
 <p>在上海做传记工坊，去见一位长辈之前，我会请他找一件年轻时用过的老物件。见了面，就从它聊起。当年在哪儿用的？怎么留到了今天？我最喜欢这时候，<span class="underlined">拉把椅子，听他慢慢往下讲。</span></p>
 <p>我在德国读的是结构工程。毕业那会儿，我想过去设计院，也想过当交易员，最后却去了罗辑思维当小编。每天写公众号，跟不同的创业者聊天。明天会认识谁，今天还猜不到，我喜欢的就是这一点。</p>
+<a class="outings-jump" href="#activities">翻翻我做的活动海报 <span aria-hidden="true">↘</span></a>
 </div>
 <aside id="shelf" class="shelf-note" aria-labelledby="shelf-heading">
   <div><h3 id="shelf-heading">要是聊起电影和书</h3><p>我的片单和书架上，总给这几部留着位置。</p></div>
@@ -546,7 +629,167 @@ button.desk-pin{cursor:pointer;color:var(--ink);font-family:var(--sans)}
   <div class="career-role"><h4>OpenDev</h4><p><strong>COO@Soveritas</strong></p></div>
   <p class="career-detail">通过 <a href="https://credits.openai-next.com/boost">OpenDev Boost 赞助计划</a>，为黑客松、AI 创赛、路演及开源和创业项目提供模型额度与算力，按需对接导师、社区、品牌和孵化资源。Boost 已赞助 600 余场开发者活动，深度共建 100 余家社区，覆盖国内至少 22 座城市及海外地区。</p>
 </li>
-</ol></section></section>
+</ol></section>
+<section class="outings" id="activities" aria-labelledby="outings-title">
+  <div class="outings-title">
+    <h3 id="outings-title">一起做过的活动</h3>
+    <p>这些海报是我给得承行做的。有时约大家聊聊怎么选合伙人，有时就为了一顿饭、一场球。</p>
+  </div>
+  <div class="outings-tabs" role="group" aria-label="按活动类型筛选" hidden>
+    <button type="button" data-topic="all" aria-pressed="true">全部</button>
+    <button type="button" data-topic="learn" aria-pressed="false">课程<span>与工作坊</span></button>
+    <button type="button" data-topic="talk" aria-pressed="false">对谈<span>与探访</span></button>
+    <button type="button" data-topic="gather" aria-pressed="false"><span>吃饭与</span>聚会</button>
+    <button type="button" data-topic="sport" aria-pressed="false">运动<span>与户外</span></button>
+    <span class="outings-total" role="status"></span>
+  </div>
+  <ul id="outings-cards" class="outings-list" role="list">
+    <li data-topic="learn">
+      <a href="media/activities/business.webp" data-story="从一个好创意到一门好生意，中间还差什么？这次我和大家聊了聊怎么设计商业模式。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/business-sm.webp" alt="两个举起双手的立体小人，头顶是红黑相间的标题"></span>
+        <strong><span>如何设计</span><span>一门好生意</span></strong><span class="outing-meta">上海 · 6 月</span>
+      </a>
+    </li>
+    <li data-topic="talk">
+      <a href="media/activities/visit.webp" data-story="去苏州看一家走过 120 年的家族企业。行程里有一场关于传承的对话，也有一段安静走路的时间。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/visit-sm.webp" alt="拱窗里的水岸夕照和竖排的探访主题"></span>
+        <strong><span>120 年</span><span>家族企业探访</span></strong><span class="outing-meta">苏州 · 7 月</span>
+      </a>
+    </li>
+    <li data-topic="gather">
+      <a href="media/activities/peach.webp" data-story="黄桃刚上市，约大家一起吃桃，聊聊时令和养生。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/peach-sm.webp" alt="两颗画着笑脸的黄桃"></span>
+        <strong>黄桃熟了</strong><span class="outing-meta">上海 · 8 月</span>
+      </a>
+    </li>
+    <li data-topic="sport">
+      <a href="media/activities/hike.webp" data-story="在吴山广场集合，向凤凰山出发。全程 10 公里，可以带上家人一起走。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/hike-sm.webp" alt="蓝色山谷前叠着山坡、相机和登山杖"></span>
+        <strong>暖冬徒步</strong><span class="outing-meta">杭州 · 1 月</span>
+      </a>
+    </li>
+    <li data-topic="gather">
+      <a href="media/activities/concert.webp" data-story="一场摇滚音乐会。把 20 首歌连起来唱，中间不歇，台下还有啤酒。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/concert-sm.webp" alt="霓虹字前，戴耳机的乐手抱着打碟机"></span>
+        <strong>上海听个响</strong><span class="outing-meta">上海 · 11 月</span>
+      </a>
+    </li>
+    <li data-topic="learn">
+      <a href="media/activities/partners.webp" data-story="创业搭班子，谁和谁能一起走下去？这次组排沙龙从合伙人之间的分工和权责谈起。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/partners-sm.webp" alt="一位背对画面的人站在金色国际象棋之间"></span>
+        <strong>选对伙伴</strong><span class="outing-meta">上海 · 7 月</span>
+      </a>
+    </li>
+    <li data-topic="learn">
+      <a href="media/activities/love.webp" data-story="从亲密关系里的心理游戏出发，练习把心里的意思说给对方听。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/love-sm.webp" alt="一枝玫瑰和恋人照片组成的纸张拼贴"></span>
+        <strong>解码爱的对话</strong><span class="outing-meta">上海 · 8 月</span>
+      </a>
+    </li>
+    <li data-topic="sport">
+      <a href="media/activities/disc-oct.webp" data-story="在浦发东方体育中心，先教新手怎么玩飞盘，再打一场六对六。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/disc-oct-sm.webp" alt="蓝色背景上，一只手举着飞盘"></span>
+        <strong>飞盘入门</strong><span class="outing-meta">上海 · 10 月</span>
+      </a>
+    </li>
+    <li data-topic="gather">
+      <a href="media/activities/bbq.webp" data-story="“放下执着，拿起肉串。”下午茶接着烧烤，我们把聚会约在了昆山。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/bbq-sm.webp" alt="橘色纸条、烤串和两杯碰在一起的啤酒"></span>
+        <strong>正念烧烤</strong><span class="outing-meta">昆山 · 9 月</span>
+      </a>
+    </li>
+    <li data-topic="talk">
+      <a href="media/activities/succession.webp" data-story="这次约的是新生代接班人，聊个人的成长，也聊一家企业怎样走得更久。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/succession-sm.webp" alt="深蓝底上的金色书法和红色折扇"></span>
+        <strong>传承尊享会</strong><span class="outing-meta">上海 · 7 月</span>
+      </a>
+    </li>
+    <li data-topic="learn">
+      <a href="media/activities/compass.webp" data-story="面对一个新的商业项目，怎么决定要不要做？这场活动用系统排列来讨论选择。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/compass-sm.webp" alt="立交桥与东西南北四个方位字母组成的罗盘"></span>
+        <strong>商业罗盘</strong><span class="outing-meta">上海 · 7 月</span>
+      </a>
+    </li>
+    <li data-topic="sport">
+      <a href="media/activities/basketball.webp" data-story="把球局约在周日傍晚。三对三，纯新手也可以来，有人带着练。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/basketball-sm.webp" alt="橙黄色背景上一只手托着篮球"></span>
+        <strong>养生篮球</strong><span class="outing-meta">上海 · 12 月</span>
+      </a>
+    </li>
+    <li data-topic="gather">
+      <a href="media/activities/dinner.webp" data-story="在昆山花桥约了顿午饭。私房菜，限定菜单，边吃边聊。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/dinner-sm.webp" alt="几盘菜围着方框里的橙色小饭局三个字"></span>
+        <strong>一顿小饭局</strong><span class="outing-meta">昆山 · 9 月</span>
+      </a>
+    </li>
+    <li data-topic="learn">
+      <a href="media/activities/energy.webp" data-story="团队带久了，自己的能量从哪儿来？这次工作坊聊疲惫、精力和带团队的状态。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/energy-sm.webp" alt="一束光落在两只手之间"></span>
+        <strong><span>重塑心力</span><span>工作坊</span></strong><span class="outing-meta">上海 · 8 月</span>
+      </a>
+    </li>
+    <li data-topic="talk">
+      <a href="media/activities/tea.webp" data-story="“仅限十席，只聊真话。”这场小范围的茶话会，想听听接班人自己说需要什么。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/tea-sm.webp" alt="浅灰色纸面上的中英文邀请函"></span>
+        <strong><span>二代们的真需求</span><span>共创茶话会</span></strong><span class="outing-meta">上海 · 11 月</span>
+      </a>
+    </li>
+    <li data-topic="sport">
+      <a href="media/activities/disc-nov.webp" data-story="晚上的飞盘局。两小时的场地，留给想从头学起的新手。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/disc-nov-sm.webp" alt="浅绿背景和蓝白相间的飞盘"></span>
+        <strong><span>飞盘入门</span><span> · 第 2 期</span></strong><span class="outing-meta">上海 · 11 月</span>
+      </a>
+    </li>
+    <li data-topic="learn">
+      <a href="media/activities/talent.webp" data-story="我们用系统排列来探索自己的天赋，聊聊怎么用擅长的事为别人创造价值。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/talent-sm.webp" alt="星空、带锁的书和蓝色双螺旋"></span>
+        <strong>天赋变现</strong><span class="outing-meta">10 月 · 工作坊</span>
+      </a>
+    </li>
+    <li data-topic="sport">
+      <a href="media/activities/badminton.webp" data-story="在桃浦约了一场双打。给第一次上场的朋友安排了一对一教学。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/badminton-sm.webp" alt="紫色球场和一副斜放的球拍"></span>
+        <strong>休闲羽毛球</strong><span class="outing-meta">上海 · 12 月</span>
+      </a>
+    </li>
+    <li data-topic="sport">
+      <a href="media/activities/disc-campus.webp" data-story="这次把飞盘局约在上海纽约大学。周六下午两小时，限 12 人，打六对六。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/disc-campus-sm.webp" alt="浅紫色背景上的第四期飞盘海报"></span>
+        <strong><span>飞盘入门</span><span> · 第 4 期</span></strong><span class="outing-meta">上海 · 11 月</span>
+      </a>
+    </li>
+    <li data-topic="sport">
+      <a href="media/activities/disc-coaching.webp" data-story="一场面向新人的飞盘局。安排了一对一教学，再分组打六对六。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/disc-coaching-sm.webp" alt="蓝色肌理底上的第五期飞盘海报"></span>
+        <strong><span>飞盘入门</span><span> · 第 5 期</span></strong><span class="outing-meta">上海 · 12 月</span>
+      </a>
+    </li>
+    <li data-topic="sport">
+      <a href="media/activities/disc-dec.webp" data-story="又一个周六下午，还是在上海纽约大学。这次把场地时间留到了三点半。">
+        <span class="outing-print"><img loading="lazy" decoding="async" width="405" height="720" src="media/activities/disc-dec-sm.webp" alt="彩色渐变背景上的第六期飞盘海报"></span>
+        <strong><span>飞盘入门</span><span> · 第 6 期</span></strong><span class="outing-meta">上海 · 12 月</span>
+      </a>
+    </li>
+  </ul>
+  <button class="outings-more" type="button" aria-controls="outings-cards" aria-expanded="false" hidden>展开全部</button>
+  <dialog class="outing-viewer" aria-labelledby="outing-name">
+    <button type="button" class="outing-close" aria-label="关闭海报" autofocus>×</button>
+    <div class="outing-art"><img alt=""></div>
+    <div class="outing-info">
+      <div aria-live="polite" aria-atomic="true">
+        <div class="outing-when"></div>
+        <h4 id="outing-name"></h4>
+        <p class="outing-story"></p>
+      </div>
+      <div class="outing-controls">
+        <button type="button" aria-label="上一张海报">←</button>
+        <span class="outing-counter"></span>
+        <button type="button" aria-label="下一张海报">→</button>
+      </div>
+    </div>
+  </dialog>
+</section>
+</section>
 <section class="method-band grain values" id="02" aria-labelledby="values-title"><div class="wrap section">
 <div class="section-id"><span class="number">02</span> BELIEFS</div>
 <div class="belief-layout"><div class="belief-intro">
@@ -654,6 +897,107 @@ button.desk-pin{cursor:pointer;color:var(--ink);font-family:var(--sans)}
   </div>
 </section>
 </main>
+<script>
+(() => {
+  const section = document.getElementById('activities');
+  const tabs = section.querySelector('.outings-tabs');
+  const total = section.querySelector('.outings-total');
+  const more = section.querySelector('.outings-more');
+  const cards = [...section.querySelectorAll('.outings-list li')];
+  const viewer = section.querySelector('dialog');
+  let topic = 'all', expanded = false, selection = cards, position = 0;
+
+  function refresh() {
+    const columns = Number(getComputedStyle(section).getPropertyValue('--across'));
+    const limit = columns < 4 ? columns * 2 : columns;
+    selection = cards.filter(card => topic === 'all' || card.dataset.topic === topic);
+    const fold = topic === 'all' && selection.length > limit;
+    const visible = fold && !expanded ? selection.slice(0,limit) : selection;
+    cards.forEach(card => card.hidden = !visible.includes(card));
+    more.hidden = !fold;
+    more.setAttribute('aria-expanded',String(expanded));
+    more.textContent = expanded ? '收起海报' : '展开全部 ' + selection.length + ' 张';
+    total.textContent = '共 ' + selection.length + ' 张';
+  }
+  tabs.addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (!button || topic === button.dataset.topic) return;
+    topic = button.dataset.topic;
+    expanded = false;
+    for (const tab of tabs.querySelectorAll('button')) tab.setAttribute('aria-pressed',String(tab === button));
+    refresh();
+  });
+  more.addEventListener('click', () => {
+    const firstNew = cards.find(card => card.hidden);
+    expanded = !expanded;
+    refresh();
+    if (expanded) firstNew.querySelector('a').focus({preventScroll:true});
+    else tabs.querySelector('button').focus({preventScroll:true});
+    (expanded ? firstNew : section).scrollIntoView({block:'start',behavior:'instant'});
+  });
+  tabs.hidden = false;
+  refresh();
+  window.addEventListener('resize', refresh);
+
+  // Each poster link still opens a safe full-size rendition without dialog support.
+  if (!viewer.showModal) return;
+  const image = viewer.querySelector('img');
+  const frame = viewer.querySelector('.outing-art');
+  const close = viewer.querySelector('.outing-close');
+  const [prev,next] = viewer.querySelectorAll('.outing-controls button');
+  function show(index) {
+    position = (index + selection.length) % selection.length;
+    const card = selection[position];
+    const link = card.querySelector('a');
+    image.alt = link.querySelector('img').alt;
+    image.src = link.href;
+    const title = link.querySelector('strong').cloneNode(true);
+    viewer.querySelector('#outing-name').replaceChildren(...title.childNodes);
+    viewer.querySelector('.outing-when').textContent = link.querySelector('.outing-meta').textContent;
+    viewer.querySelector('.outing-story').textContent = link.dataset.story;
+    viewer.querySelector('.outing-counter').textContent = (position + 1) + ' / ' + selection.length;
+    viewer.scrollTop = 0;
+  }
+  for (const card of cards) {
+    const link = card.querySelector('a');
+    link.setAttribute('aria-haspopup','dialog');
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button) return;
+      event.preventDefault();
+      show(selection.indexOf(card));
+      viewer.showModal();
+    });
+  }
+  close.addEventListener('click', () => viewer.close());
+  prev.addEventListener('click', () => show(position-1));
+  next.addEventListener('click', () => show(position+1));
+  viewer.addEventListener('keydown',event => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      show(position + (event.key === 'ArrowLeft' ? -1 : 1));
+    }
+  });
+  viewer.addEventListener('click',event => {
+    if (event.target !== viewer) return;
+    const r = viewer.getBoundingClientRect();
+    if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) viewer.close();
+  });
+  let start;
+  frame.addEventListener('pointerdown',event => {
+    if (event.pointerType !== 'touch') return;
+    start = event.isPrimary ? event : null;
+  });
+  frame.addEventListener('pointercancel',() => start = null);
+  frame.addEventListener('pointerup',event => {
+    if (!start || start.pointerId !== event.pointerId) return;
+    const dx = event.clientX - start.clientX;
+    const dy = event.clientY - start.clientY;
+    start = null;
+    if (Math.abs(dx) > Math.max(45,Math.abs(dy)*1.5)) show(position + (dx < 0 ? 1 : -1));
+  });
+})();
+
+</script>
 <footer class="index-footer"><div class="wrap footer-inner"><p>© 2026 LU MING &nbsp; / &nbsp; 探索一下路明是谁</p><a href="#00">回到封面 ↑</a></div></footer>
 <script>
 
